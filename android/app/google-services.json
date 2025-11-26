@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "999688711728",
+    "project_id": "curdwithflutter-eeaf4",
+    "storage_bucket": "curdwithflutter-eeaf4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:999688711728:android:eacb3a8503e00bc87687f5",
+        "android_client_info": {
+          "package_name": "com.example.curd_opration"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWJJjm2oHPv8kQjswQzUlh240XTxcahII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
